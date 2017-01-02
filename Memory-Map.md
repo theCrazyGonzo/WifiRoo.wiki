@@ -1,7 +1,3 @@
-# ESP8266
-This page describes the physical memory layout, IO-Register and Exception Vectors of the ESP8266.<br>
-
-
 ## ROM Layout (without OTA upgrades)
 | Address 	| Size 	| Name 	| Description 	|
 |---------	|------	|---------------------------	|---------------------------------------------------	|
