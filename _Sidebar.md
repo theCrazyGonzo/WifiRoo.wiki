@@ -1,4 +1,6 @@
-## [Home](Home)
+### [Home](Home)
+
+***
 
 ### Hardware
 + [ESP8266 - Memory Map](Memory Map)
@@ -7,6 +9,10 @@
 + PCB
 + Integration
 
-## Software
+***
+
+### Software
 * Toolchain
 * De#
+
+***
