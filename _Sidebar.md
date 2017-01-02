@@ -1,23 +1,16 @@
-### [Home](Home)
+#### [Home](Home)
 
-***
-
-### Hardware
+#### Hardware
 + Schematic
 + PCB
 + Integration
 
-***
-
-### ESP8266
+#### ESP8266
 + [Memory Map](Memory Map)
 + [Boot Process](Boot Process)
 
-
-***
-
-### Software
+#### Software
 * Toolchain
 * De#
 
-***
+#### [Datasheets](Datasheets)
